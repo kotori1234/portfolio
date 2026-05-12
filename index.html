@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">Portfolio</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#works">Works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="メニュー">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#works" class="mobile-link">Works</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <p class="hero-sub reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">Your Name</h1>
+      <p class="hero-role reveal">Web Designer &amp; Developer</p>
+      <a href="#works" class="btn reveal">View My Work</a>
+    </div>
+    <div class="hero-scroll">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label reveal">About</div>
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="about-img-placeholder">
+            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="80" r="40" fill="#e0e0e0"/>
+              <ellipse cx="100" cy="170" rx="65" ry="45" fill="#e0e0e0"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about-content">
+          <h2 class="reveal">自分らしく、<br/><em>丁寧に。</em></h2>
+          <p class="reveal">ここに自己紹介文を入力してください。あなたの強み、経験、こだわりなどを書くと読者に伝わりやすくなります。シンプルで誠実な言葉が一番です。</p>
+          <div class="skills reveal">
+            <span class="skill-tag">UI Design</span>
+            <span class="skill-tag">HTML / CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="works section" id="works">
+    <div class="container">
+      <div class="section-label reveal">Works</div>
+      <h2 class="section-title reveal">Selected Projects</h2>
+      <div class="works-grid">
+
+        <article class="work-card reveal">
+          <div class="work-img" style="background:#f0ede8;">
+            <div class="work-img-inner">01</div>
+          </div>
+          <div class="work-info">
+            <span class="work-category">Web Design</span>
+            <h3 class="work-title">Project Name</h3>
+            <p class="work-desc">プロジェクトの簡単な説明を入れてください。</p>
+            <a href="#" class="work-link">View Project →</a>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="work-img" style="background:#e8ecf0;">
+            <div class="work-img-inner">02</div>
+          </div>
+          <div class="work-info">
+            <span class="work-category">Development</span>
+            <h3 class="work-title">Project Name</h3>
+            <p class="work-desc">プロジェクトの簡単な説明を入れてください。</p>
+            <a href="#" class="work-link">View Project →</a>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="work-img" style="background:#ede8f0;">
+            <div class="work-img-inner">03</div>
+          </div>
+          <div class="work-info">
+            <span class="work-category">Branding</span>
+            <h3 class="work-title">Project Name</h3>
+            <p class="work-desc">プロジェクトの簡単な説明を入れてください。</p>
+            <a href="#" class="work-link">View Project →</a>
+          </div>
+        </article>
+
+        <article class="work-card reveal">
+          <div class="work-img" style="background:#e8f0eb;">
+            <div class="work-img-inner">04</div>
+          </div>
+          <div class="work-info">
+            <span class="work-category">UI / UX</span>
+            <h3 class="work-title">Project Name</h3>
+            <p class="work-desc">プロジェクトの簡単な説明を入れてください。</p>
+            <a href="#" class="work-link">View Project →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label reveal">Contact</div>
+      <h2 class="section-title reveal">Get In Touch</h2>
+      <p class="contact-lead reveal">お仕事のご依頼・ご相談はお気軽にどうぞ。</p>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="メッセージを入力してください" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Your Name. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Twitter</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
